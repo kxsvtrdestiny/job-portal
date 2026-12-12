@@ -1,0 +1,6 @@
+**
+!week07/job-portal/go.mod
+!week07/job-portal/go.sum
+!week07/job-portal/api/**
+!week07/job-portal/vendor/**
+!week07/job-portal/logic-service/*.go

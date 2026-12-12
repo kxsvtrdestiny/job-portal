@@ -1,0 +1,20 @@
+syntax="proto3";
+package portal;
+option go_package="portal/api";
+service Portal {
+ rpc Call(Request) returns (Reply);
+ rpc Analyze(Request) returns (stream Reply);
+}
+message Request {
+ string action=1;
+ int64 user=2;
+ string role=3;
+ int64 job=4;
+ int64 application=5;
+ bytes body=6;
+ string filename=7;
+ bytes file=8;
+ int32 page=9;
+ int32 size=10;
+}
+message Reply {bytes body=1; string event=2;}
